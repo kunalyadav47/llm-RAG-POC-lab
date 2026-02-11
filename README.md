@@ -28,3 +28,7 @@ Concepts used:
 - Schema prompting
 - Output validation
 - Reliable AI responses for automation
+
+## Data
+
+Sample PDF added for testing the PDF-to-notes pipeline.
