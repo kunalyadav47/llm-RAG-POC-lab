@@ -19,3 +19,12 @@ Concepts used:
 - Embeddings
 - Semantic similarity
 - Retrieval before generation (RAG idea)
+
+## 3. Structured JSON Prompting
+
+This example shows how schema-based prompts can force LLMs to produce predictable, machine-readable outputs.
+
+Concepts used:
+- Schema prompting
+- Output validation
+- Reliable AI responses for automation
